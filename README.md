@@ -32,3 +32,4 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
 
 ### 3.Ahora guarda y no vulvas a abrir o almenos no lo cambies hasta que acabe el curso
   -un placer
+  -Vaya bien
